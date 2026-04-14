@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Домашняя кондитерская</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <p class="badge">Домашняя кондитерская</p>
+        <h1 id="brand-name">Сладости на заказ</h1>
+        <p id="brand-description" class="subtitle"></p>
+        <div class="hero__actions">
+          <a id="call-link" class="btn btn--primary" href="#">Позвонить</a>
+          <a id="whatsapp-link" class="btn" href="#" target="_blank" rel="noreferrer">WhatsApp</a>
+          <a id="instagram-link" class="btn" href="#" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section" aria-labelledby="catalog-title">
+        <div class="section__head">
+          <h2 id="catalog-title">Каталог работ</h2>
+          <p>Фото, видео и цены. Нажмите на карточку, чтобы связаться.</p>
+        </div>
+        <div id="products-grid" class="grid"></div>
+      </section>
+
+      <section class="section" aria-labelledby="contacts-title">
+        <h2 id="contacts-title">Контакты</h2>
+        <div class="contacts" id="contacts"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> <span id="footer-name"></span>. Сделано с любовью ❤️</p>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
